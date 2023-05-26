@@ -13,7 +13,7 @@ After installing the [ESPTool extension](https://marketplace.visualstudio.com/it
 >You may need to hold the BOOT button on your device if you get an error about not being in boot mode.
 
 ## Installing supporting software to make this work
-The extension itself only provides a convenient interface around the ESPTool Python module. (The goal is to let you point and click instead of typing command-line options.) As such, you need to have the ESPTool Python module working first.
+The extension itself provides a convenient interface around the ESPTool Python module. It doesn't do the actual work of flashing. (The goal is to let you point and click instead of typing command-line options.) As such, you need to have the ESPTool Python module working first.
 
 If you're currently flashing using command-line (e.g. `py.exe -m esptool write_flash`) you're already set.
 
