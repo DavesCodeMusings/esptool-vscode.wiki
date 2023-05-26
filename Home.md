@@ -23,3 +23,5 @@ If you don't have this set up yet, fear not, it's pretty easy.
 2. Install Python using the defaults.
 3. Use Python's pip tool to install the ESPTool module.
 4. Verify things work using the command-line method of flashing.
+
+See the [ESPTool docs](https://docs.espressif.com/projects/esptool/en/latest/esp32/) for more information.
