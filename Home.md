@@ -15,7 +15,7 @@ After installing the [ESPTool extension](https://marketplace.visualstudio.com/it
 ## Installing supporting software to make this work
 The extension itself provides a convenient interface around the ESPTool Python module. It doesn't do the actual work of flashing. (The goal is to let you point and click instead of typing command-line options.) As such, you need to have the ESPTool Python module working first.
 
-If you're currently flashing using command-line (e.g. `py.exe -m esptool write_flash`) you're already set.
+If you're currently flashing using command-line (e.g. `py.exe -m esptool write_flash`) you're ready to go.
 
 If you don't have this set up yet, fear not, it's pretty easy.
 
