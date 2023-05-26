@@ -1,5 +1,5 @@
 # How to flash your ESP device from VS Code
-The ESPTool Visual Studio Code extension gives access to the esptool Python module from within VS Code. It let's you browse for firmware files using a file dialog and start flashing with a few clicks of the mouse.
+The ESPTool Visual Studio Code extension gives access to the esptool Python module from within VS Code. It let's you browse for firmware files using a file dialog and start flashing with a click of the mouse.
 
 ## Flashing a device
 After installing the [ESPTool extension](https://marketplace.visualstudio.com/items?itemName=DavesCodeMusings.esptool) and its Python dependencies, you can flash your ESP device like this:
